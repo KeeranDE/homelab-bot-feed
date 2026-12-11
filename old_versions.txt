@@ -4,12 +4,12 @@ beszel:v0.21.2
 dockge:1.5.0
 filebrowser:v2.2.1-beta
 grafana:v13.4.0
-homeassistant:2026.12.1
+homeassistant:2026.12.2
 jellyfin:v12.4
 mosquitto:v2.1.4
 npm:v2.17.1
 ollama:v0.40.21
-paperless:v3.5.1
-prometheus:v3.16.0
+paperless:v3.6.0
+prometheus:v3.17.0
 uptime:2.5.13
 vaultwarden:1.37.5
