@@ -9,7 +9,7 @@ jellyfin:v12.4
 mosquitto:v2.1.4
 npm:v2.17.1
 ollama:v0.40.22
-paperless:v3.6.0
+paperless:v3.6.1
 prometheus:v3.17.0
 uptime:2.5.13
 vaultwarden:1.37.5
