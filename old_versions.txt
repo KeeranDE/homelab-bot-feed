@@ -12,4 +12,4 @@ ollama:v0.40.25
 paperless:v3.6.2
 prometheus:v3.17.0
 uptime:2.5.13
-vaultwarden:1.37.5
+vaultwarden:1.38.0
