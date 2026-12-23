@@ -3,7 +3,7 @@ authelia:v4.39.28
 beszel:v0.21.2
 dockge:1.5.0
 filebrowser:v2.1.1-stable
-grafana:v13.4.0
+grafana:v13.4.1
 homeassistant:2026.12.3
 jellyfin:v12.4
 mosquitto:v2.1.4
