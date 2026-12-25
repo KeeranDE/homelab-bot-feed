@@ -8,7 +8,7 @@ homeassistant:2026.12.3
 jellyfin:v12.4
 mosquitto:v2.1.4
 npm:v2.17.1
-ollama:v0.40.25
+ollama:v0.40.26
 paperless:v3.6.3
 prometheus:v3.17.0
 uptime:2.5.13
