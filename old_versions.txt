@@ -11,5 +11,5 @@ npm:v2.17.1
 ollama:v0.40.26
 paperless:v3.6.3
 prometheus:v3.17.0
-uptime:2.5.13
+uptime:2.5.14
 vaultwarden:1.38.0
